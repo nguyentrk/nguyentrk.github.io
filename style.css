@@ -76,3 +76,23 @@ h2 { margin-bottom: 1.65rem; font-size: clamp(2.3rem, 4.2vw, 3.55rem); line-heig
 }
 
 .research-image { display: block; width: 100%; height: auto; margin-top: 1rem; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #191D1B;
+    --ink: #F3EEE3;
+    --muted: #BFCBC2;
+    --accent: #A4D6B8;
+    --line: #414D45;
+    --tint: #232B27;
+  }
+
+  .button {
+    color: #191D1B;
+    background: #A4D6B8;
+  }
+
+  .button:hover {
+    background: #C3E8CF;
+  }
+}
