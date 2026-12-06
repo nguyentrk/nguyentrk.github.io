@@ -130,7 +130,34 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Nguyen Khoa Tran</p>
+      <div>
+  <p>© 2026 Nguyen Khoa Tran</p>
+
+  <p id="visitor-count" style="
+    font-size: 0.85rem;
+    font-style: italic;
+    opacity: 0.75;
+    margin-top: 6px;
+  "></p>
+</div>
+
+<script data-goatcounter="https://nguyentrk.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js">
+</script>
+
+<script>
+  fetch('https://nguyentrk.goatcounter.com/counter/TOTAL.json')
+    .then(response => {
+      if (!response.ok) throw new Error();
+      return response.json();
+    })
+    .then(data => {
+      const unit = data.count === '1' ? 'visit' : 'visits';
+      document.getElementById('visitor-count').textContent =
+        `${data.count} ${unit} since December 2026`;
+    })
+    .catch(() => {});
+</script>
       <a href="#top">Back to top</a>
     </div>
   </footer>
