@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyen Khoa Tran, PhD — Comparative Literature &amp; Environmental Humanities</title>
+  <meta name="description" content="Academic portfolio of Dr. Nguyen Khoa Tran, PhD in Comparative Literature (Chulalongkorn University). Research in Southeast Asian literature and film, necropolitics, environmental humanities, and postcolonial theory." />
+  <meta property="og:title" content="Nguyen Khoa Tran, PhD — Comparative Literature" />
+  <meta property="og:description" content="Researching representations of death, structural violence, memory, and riverscapes in Southeast Asian literature and film." />
+  <meta property="og:type" content="website" />
+
+  <!-- Classic literary serif typography (similar to Dr. Lydia Shaw's portfolio) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f8f6f0;
+      --bg-alt: #f2efe6;
+      --surface: #fdfcf9;
+      --ink: #1e2420;
+      --ink-muted: #525b54;
+      --accent: #2c4a3b;
+      --accent-hover: #1f362a;
+      --accent-soft: #e6ece8;
+      --border: #dfd9ca;
+      --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-body: "EB Garamond", Georgia, "Times New Roman", serif;
+      --max-width: 980px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(44, 74, 59, 0.28);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      border-bottom-color: var(--accent-hover);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      z-index: 1000;
+      border: none;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(248, 246, 240, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      border-bottom: none;
+      white-space: nowrap;
+    }
+
+    .brand:hover {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 1.05rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      border-bottom: 2px solid transparent;
+      padding: 0.15rem 0;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      padding: 0.3rem 0.7rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    /* Main Layout */
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    section {
+      padding: 3.25rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.2;
+      margin-top: 0;
+    }
+
+    .section-label {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.45rem;
+    }
+
+    .section-title {
+      font-size: 2.05rem;
+      margin-bottom: 1.5rem;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 3.5rem 0 3.25rem;
+      display: grid;
+      grid-template-columns: 1.55fr 0.95fr;
+      gap: 2.75rem;
+      align-items: center;
+    }
+
+    .hero-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .hero-tab {
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(44, 74, 59, 0.22);
+      padding: 0.2rem 0.65rem;
+      border-radius: 3px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-affiliation {
+      font-size: 1.05rem;
+      color: var(--ink-muted);
+      font-style: italic;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-bio {
+      font-size: 1.06rem;
+      margin-bottom: 1.5rem;
+      color: var(--ink);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 0.55rem 1.15rem;
+      border-radius: 4px;
+      border: 1px solid var(--accent);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #fdfcf9;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #fdfcf9;
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--accent);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--accent-soft);
+      color: var(--accent-hover);
+    }
+
+    /* Key Research Areas (Lydia Shaw style pills) */
+    .keywords-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .keyword-pill {
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 0.22rem 0.75rem;
+      background-color: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--ink);
+    }
+
+    /* Portrait Frame */
+    .portrait-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.75rem;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(30, 36, 32, 0.05);
+    }
+
+    .portrait-box {
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(145deg, #eae5d8 0%, #dcd5c3 100%);
+      border-radius: 3px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--accent);
+      position: relative;
+    }
+
+    .portrait-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .portrait-fallback {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .portrait-monogram {
+      font-family: var(--font-display);
+      font-size: 2.6rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      border: 1.5px solid var(--accent);
+      width: 4.8rem;
+      height: 4.8rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portrait-caption {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      font-style: italic;
+      margin-top: 0.55rem;
+      text-align: center;
+    }
+
+    /* Cards & Grids */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.45rem 1.6rem;
+    }
+
+    .card h3 {
+      font-size: 1.32rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-meta {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      font-style: italic;
+      margin-bottom: 0.65rem;
+    }
+
+    /* Publications */
+    .pub-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .filter-btn {
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.32rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fdfcf9;
+    }
+
+    .pub-group-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 1.8rem 0 0.85rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pub-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .pub-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 4px;
+      padding: 1.1rem 1.35rem;
+    }
+
+    .pub-item.hidden {
+      display: none;
+    }
+
+    .pub-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .badge {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.14rem 0.55rem;
+      border-radius: 3px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .badge-neutral {
+      background: var(--bg-alt);
+      color: var(--ink-muted);
+    }
+
+    .pub-citation {
+      font-size: 1rem;
+      margin: 0;
+    }
+
+    details.pub-details {
+      margin-top: 0.6rem;
+    }
+
+    details.pub-details summary {
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      cursor: pointer;
+      display: inline-block;
+      user-select: none;
+    }
+
+    details.pub-details p {
+      margin: 0.5rem 0 0;
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      padding-left: 0.75rem;
+      border-left: 2px solid var(--border);
+    }
+
+    /* Timeline (Education & Conferences) */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 1.25rem;
+      align-items: baseline;
+    }
+
+    .timeline-year {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .timeline-body h3 {
+      font-size: 1.22rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .timeline-sub {
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .timeline-note {
+      font-size: 0.95rem;
+      color: var(--ink);
+      margin: 0.25rem 0 0;
+    }
+
+    /* Languages, Membership, Referees */
+    .three-col {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    /* Contact & Footer */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 0.75rem;
+    }
+
+    footer {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 2.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    @media (max-width: 780px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .portrait-card {
+        max-width: 280px;
+      }
+
+      .two-col,
+      .three-col,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+      }
+
+      .nav-toggle {
+        display: inline-block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        padding: 1rem 1.5rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+    }
+
+    /* CV Request Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(30, 36, 32, 0.52);
+      backdrop-filter: blur(3px);
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      max-width: 480px;
+      width: 100%;
+      padding: 1.75rem;
+      box-shadow: 0 18px 45px rgba(30, 36, 32, 0.18);
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 0.9rem;
+      right: 1rem;
+      background: none;
+      border: none;
+      font-size: 1.4rem;
+      color: var(--ink-muted);
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .modal-close:hover {
+      color: var(--ink);
+    }
+
+    .form-field {
+      margin-bottom: 0.9rem;
+    }
+
+    .form-field label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      color: var(--ink);
+    }
+
+    .form-field input,
+    .form-field textarea {
+      width: 100%;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--bg);
+      font-family: var(--font-body);
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    .form-field input:focus,
+    .form-field textarea:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+    }
+
+    .form-status {
+      margin-top: 0.75rem;
+      font-size: 0.92rem;
+      color: var(--accent);
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="#top">Nguyen Khoa Tran, PhD</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#conferences">Conferences</a>
+        <a href="#credentials">Profile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div>
+        <div class="hero-tabs" aria-label="Primary disciplines">
+          <span class="hero-tab">Comparative Literature</span>
+          <span class="hero-tab">Environmental Humanities</span>
+          <span class="hero-tab">Southeast Asian Studies</span>
+        </div>
+        <h1>Nguyen Khoa Tran, PhD</h1>
+        <p class="hero-affiliation">
+          Department of Comparative Literature, Faculty of Arts, Chulalongkorn University
+        </p>
+        <p class="hero-bio">
+          My research examines representations of death and structural violence in Southeast Asian literature and film, with particular attention to Vietnamese and Thai works and narratives of the Mekong region. I bring comparative literary and film analysis into dialogue with necropolitics, environmental humanities, and postcolonial theory to investigate how dead bodies, memory, and riverscapes register historical violence and sustain forms of posthumous agency.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" id="openCvModalHero">Request CV</button>
+          <a class="btn btn-outline" href="https://orcid.org" target="_blank" rel="noopener noreferrer">ORCID</a>
+          <a class="btn btn-outline" href="#publications">Selected Publications</a>
+        </div>
+
+        <div class="keywords-wrap" aria-label="Key research areas">
+          <span class="keyword-pill">Southeast Asian Literature &amp; Film</span>
+          <span class="keyword-pill">Necropolitics</span>
+          <span class="keyword-pill">Environmental Humanities</span>
+          <span class="keyword-pill">Postcolonial Theory</span>
+          <span class="keyword-pill">Mekong Riverscapes</span>
+          <span class="keyword-pill">Postmemory &amp; Haunting</span>
+        </div>
+      </div>
+
+      <aside class="portrait-card">
+        <div class="portrait-box" id="portraitBox">
+          <!-- Khi đưa lên GitHub Pages, thay khối .portrait-fallback bằng thẻ <img src="tên-ảnh-của-bạn.jpg" alt="Portrait of Dr. Nguyen Khoa Tran" /> -->
+          <div class="portrait-fallback" id="portraitFallback">
+            <div class="portrait-monogram">NKT</div>
+            <span style="font-size:0.9rem; color: var(--ink-muted);">Portrait Slot</span>
+          </div>
+        </div>
+        <div class="portrait-caption">Bangkok · Ho Chi Minh City</div>
+      </aside>
+    </section>
+
+    <!-- Optional photo / landscape divider slot: insert <img> here later -->
+
+    <!-- RESEARCH & CURRENT WRITING -->
+    <section id="research">
+      <div class="section-label">Research</div>
+      <h2 class="section-title">Doctoral Research &amp; Current Writing</h2>
+
+      <div class="two-col">
+        <article class="card">
+          <div class="card-meta">Doctoral Dissertation · Chulalongkorn University (Defended 21 September 2026)</div>
+          <h3>To All the Indestructible Corpses: Necropolitics, Riverscape, and Resistance in Local Narratives of the Mekong River</h3>
+          <p>
+            Ph.D. in Comparative Literature (Result: <em>Very Good</em>). Supervised by Assoc. Prof. Dr. Phrae Chittiphalangsri at the Chalermprakiat Center of Translation and Interpretation, Faculty of Arts, Chulalongkorn University.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta">Postdoctoral &amp; Monograph Development</div>
+          <h3>Current Writing</h3>
+          <p>
+            Preparing revisions of my doctoral dissertation toward a book monograph on necropolitics, riverscapes, and posthumous resistance in Mekong narratives.
+          </p>
+          <p style="margin-bottom:0;">
+            Additional forthcoming articles and encyclopedia contributions are available upon request in my full academic CV.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+      <div class="section-label">Scholarship</div>
+      <h2 class="section-title">Publications</h2>
+
+      <div class="pub-filters" role="group" aria-label="Filter publications by category">
+        <button class="filter-btn active" data-filter="all">All (6)</button>
+        <button class="filter-btn" data-filter="journal">Journal Articles (4)</button>
+        <button class="filter-btn" data-filter="chapter">Book Chapters (2)</button>
+      </div>
+
+      <h3 class="pub-group-title" data-group="journal">Journal Articles</h3>
+      <ul class="pub-list">
+        <li class="pub-item" data-category="journal">
+          <div class="pub-header">
+            <span class="badge">Forthcoming · 2026</span>
+          </div>
+          <p class="pub-citation">
+            Tran, N. K. (2026). Necropower on the Tip of the Tongue: Surplus Bodies and Posthumous Resistance in Khải Đơn’s Poetry of the Cần Thơ Bridge Collapse. <em>Kritika Kultura</em>, 51.
+          </p>
+          <details class="pub-details">
+            <summary>Notes &amp; Focus</summary>
+            <p>Analyzes infrastructural violence, surplus bodies, and posthumous poetic testimony in contemporary Vietnamese poetry.</p>
+          </details>
+        </li>
+
+        <li class="pub-item" data-category="journal">
+          <div class="pub-header">
+            <span class="badge badge-neutral">Published · 2026</span>
+          </div>
+          <p class="pub-citation">
+            Tran, N. K. (2026). Tropicophobia and the Ambivalence of Imperial Masculinity in Jean Rhys’s <em>Wide Sargasso Sea</em>. <em>Mahidol University Journal of Language and Culture</em>, 45(1), 149–165.
+          </p>
+        </li>
+
+        <li class="pub-item" data-category="journal">
+          <div class="pub-header">
+            <span class="badge badge-neutral">Published · 2022 · In Vietnamese</span>
+          </div>
+          <p class="pub-citation">
+            Trần, K. N., &amp; Phan, T. L. (2022). Approaches to Multimodal Discourse Analysis: A Survey on Thai Movie Posters. <em>Ho Chi Minh City University of Education Journal of Science</em>, 19(7), 1015–1028.
+          </p>
+        </li>
+
+        <li class="pub-item" data-category="journal">
+          <div class="pub-header">
+            <span class="badge badge-neutral">Published · 2021 · In Vietnamese</span>
+          </div>
+          <p class="pub-citation">
+            Trần, K. N. (2021). Cultural Reflection in Chart Korbjitti’s Novel <em>The Judgment</em>: From Literature to Movie. <em>Ho Chi Minh City University of Education Journal of Science</em>, 18(1), 69–82.
+          </p>
+        </li>
+      </ul>
+
+      <h3 class="pub-group-title" data-group="chapter">Book Chapters</h3>
+      <ul class="pub-list">
+        <li class="pub-item" data-category="chapter">
+          <div class="pub-header">
+            <span class="badge badge-neutral">Published · 2025 · Springer</span>
+          </div>
+          <p class="pub-citation">
+            Tran, N. K. (2025). Poe’s Wandering Orangutan in Annam and Siam: Colonial Abjection and the Return of the Others in “The Fingerprints on the Ceiling” and “The Murderer of Bangkhunphrom.” In C. P. Pham, J. M. C. Sy, &amp; T. N. T. Nguyen (Eds.), <em>Decolonizing Comparative Literature: Reading Across Southeast Asian Literatures</em> (Asia in Transition, Vol. 30, pp. 239–260). Springer, Singapore.
+          </p>
+        </li>
+
+        <li class="pub-item" data-category="chapter">
+          <div class="pub-header">
+            <span class="badge badge-neutral">Published · 2022 · In Vietnamese</span>
+          </div>
+          <p class="pub-citation">
+            Trần, K. N. (2022). Image of Buddha in Thai Folktales. <em>Buddhist Studies</em>, 2, 284–299. Social Sciences Publishing House, Vietnam.
+          </p>
+        </li>
+      </ul>
+
+    </section>
+
+
+    <!-- CONFERENCES -->
+    <section id="conferences">
+      <div class="section-label">Presentations</div>
+      <h2 class="section-title">Conference Presentations</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2026</div>
+          <div class="timeline-body">
+            <h3>To Vanish in Bangkok, to Die in Saigon: Commodified Domesticity and the Unruliness of Urban Deaths in Prabda Yoon’s “Something in the Air” and Phan Hồn Nhiên’s “The Left Wing”</h3>
+            <div class="timeline-sub">International Conference on Vietnamese Literature from Đổi Mới to the Present (1986–2026) · Hanoi, Vietnam</div>
+            <p class="timeline-note">Proceedings forthcoming in February 2027.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2025</div>
+          <div class="timeline-body">
+            <h3>“What Is It Like to Be Watched?”: Nonhuman Gaze and the Duality of Corporeal Horror in <em>Goedam</em> (2020)</h3>
+            <div class="timeline-sub">International Conference of ASEAN Studies (KIAS-BUFS) · Busan, South Korea</div>
+            <p class="timeline-note">Oral presentation.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2024</div>
+          <div class="timeline-body">
+            <h3>Do You Hear the Mekong Sing?: River as Narrator and Decolonial Ecologies in Selected Poetry</h3>
+            <div class="timeline-sub">Workshop on Researching Social and Environmental Changes from a Cultural Perspective · Chiang Mai, Thailand</div>
+            <p class="timeline-note">Oral presentation.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2023</div>
+          <div class="timeline-body">
+            <h3>Poe’s Wanderlust Orangutan in Annam and Siam: Troublesome Bodies and the Return of Otherness</h3>
+            <div class="timeline-sub">International Conference on Southeast Asian Comparative Literature · Hanoi, Vietnam</div>
+            <p class="timeline-note">Oral presentation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES, MEMBERSHIP & REFEREES -->
+    <section id="credentials">
+      <div class="section-label">Academic Profile</div>
+      <h2 class="section-title">Languages, Membership &amp; Referees</h2>
+
+      <div class="three-col">
+        <div class="card">
+          <h3>Languages</h3>
+          <p style="margin-bottom:0;">
+            <strong>Vietnamese:</strong> Native<br />
+            <strong>English:</strong> Fluent<br />
+            <strong>Thai:</strong> Fluent
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Membership</h3>
+          <p style="margin-bottom:0;">
+            Member, <strong>Gothic in Asia Association</strong>
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Referees</h3>
+          <p style="margin-bottom:0;">
+            <strong>Assoc. Prof. Dr. Phrae Chittiphalangsri</strong><br />
+            Dissertation Advisor · Chalermprakiat Center of Translation and Interpretation, Faculty of Arts, Chulalongkorn University (IATIS)
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-label">Get in Touch</div>
+      <h2 class="section-title">Contact</h2>
+
+      <div class="contact-grid">
+        <div>
+          <p>
+            <strong>Department of Comparative Literature</strong><br />
+            Faculty of Arts, Chulalongkorn University<br />
+            Bangkok 10330, Thailand
+          </p>
+          <p>
+            Email: <a href="mailto:nguyentrk@gmail.com">nguyentrk@gmail.com</a>
+          </p>
+          <button type="button" class="btn btn-primary" id="openCvModalContact">Request Full CV</button>
+        </div>
+
+        <div>
+          <p style="margin-bottom:0.4rem;"><strong>Academic &amp; Literary Profiles</strong></p>
+          <div class="contact-links">
+            <a class="btn btn-outline" href="https://scholar.google.com" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a class="btn btn-outline" href="https://orcid.org" target="_blank" rel="noopener noreferrer">ORCID</a>
+            <a class="btn btn-outline" href="https://www.goodreads.com" target="_blank" rel="noopener noreferrer">Goodreads</a>
+            <a class="btn btn-outline" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-outline" href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- CV Request Modal -->
+  <div class="modal-backdrop" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeCvModal" aria-label="Close modal">&times;</button>
+      <div class="section-label" style="margin-bottom:0.2rem;">Curriculum Vitae</div>
+      <h2 id="cvModalTitle" style="font-size:1.65rem; margin-bottom:0.4rem;">Request Full Academic CV</h2>
+      <p style="font-size:0.95rem; color:var(--ink-muted); margin-top:0; margin-bottom:1.1rem;">
+        Please enter your details below to send a CV request directly to <strong>nguyentrk@gmail.com</strong>.
+      </p>
+      <form id="cvRequestForm">
+        <div class="form-field">
+          <label for="reqName">Your Name</label>
+          <input id="reqName" name="name" type="text" required placeholder="e.g., Dr. Jane Doe" />
+        </div>
+        <div class="form-field">
+          <label for="reqEmail">Your Email</label>
+          <input id="reqEmail" name="email" type="email" required placeholder="you@university.edu" />
+        </div>
+        <div class="form-field">
+          <label for="reqAffiliation">Affiliation / Purpose</label>
+          <textarea id="reqAffiliation" name="message" rows="3" required placeholder="Institution, fellowship committee, or inquiry details..."></textarea>
+        </div>
+        <div style="display:flex; gap:0.65rem; flex-wrap:wrap; align-items:center;">
+          <button type="submit" class="btn btn-primary" id="cvSubmitBtn">Send CV Request</button>
+          <button type="button" class="btn btn-outline" id="cancelCvModal">Cancel</button>
+        </div>
+        <div class="form-status" id="cvFormStatus"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <span>&copy; 2026 Nguyen Khoa Tran &middot; <span id="gcCount">Visits since December 2026</span></span>
+    <a href="#top">Back to top &uarr;</a>
+  </footer>
+
+  <script>
+    (function () {
+      // Mobile menu toggle
+      var navToggle = document.getElementById("navToggle");
+      var navLinks = document.getElementById("navLinks");
+      if (navToggle && navLinks) {
+        navToggle.addEventListener("click", function () {
+          var isOpen = navLinks.classList.toggle("open");
+          navToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+        navLinks.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            navLinks.classList.remove("open");
+            navToggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      // Publication category filter
+      var filterButtons = document.querySelectorAll(".filter-btn");
+      var pubItems = document.querySelectorAll(".pub-item");
+      var groupTitles = document.querySelectorAll(".pub-group-title");
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var filter = btn.getAttribute("data-filter");
+          filterButtons.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+
+          pubItems.forEach(function (item) {
+            var cat = item.getAttribute("data-category");
+            if (filter === "all" || cat === filter) {
+              item.classList.remove("hidden");
+            } else {
+              item.classList.add("hidden");
+            }
+          });
+
+          groupTitles.forEach(function (title) {
+            var grp = title.getAttribute("data-group");
+            title.style.display = (filter === "all" || grp === filter) ? "block" : "none";
+          });
+        });
+      });
+
+      // Active navigation highlight on scroll
+      var sections = document.querySelectorAll("main section[id]");
+      var navItems = document.querySelectorAll(".nav-links a");
+      window.addEventListener("scroll", function () {
+        var scrollPos = window.scrollY + 120;
+        sections.forEach(function (sec) {
+          if (scrollPos >= sec.offsetTop && scrollPos < sec.offsetTop + sec.offsetHeight) {
+            var id = sec.getAttribute("id");
+            navItems.forEach(function (a) {
+              a.classList.toggle("active", a.getAttribute("href") === "#" + id);
+            });
+          }
+        });
+      }, { passive: true });
+
+      // CV Request Modal (supports Formspree/Web3Forms endpoint on GitHub Pages, with mailto fallback)
+      var CV_FORM_ENDPOINT = ""; // Paste your Formspree URL (e.g. https://formspree.io/f/xxxxxxx) here for instant silent delivery
+      var cvModal = document.getElementById("cvModal");
+      var openHero = document.getElementById("openCvModalHero");
+      var openContact = document.getElementById("openCvModalContact");
+      var closeBtn = document.getElementById("closeCvModal");
+      var cancelBtn = document.getElementById("cancelCvModal");
+      var cvForm = document.getElementById("cvRequestForm");
+      var cvStatus = document.getElementById("cvFormStatus");
+
+      function openModal() {
+        if (cvModal) {
+          cvModal.classList.add("open");
+          var nameInput = document.getElementById("reqName");
+          if (nameInput) nameInput.focus();
+        }
+      }
+
+      function closeModal() {
+        if (cvModal) {
+          cvModal.classList.remove("open");
+        }
+      }
+
+      if (openHero) openHero.addEventListener("click", openModal);
+      if (openContact) openContact.addEventListener("click", openModal);
+      if (closeBtn) closeBtn.addEventListener("click", closeModal);
+      if (cancelBtn) cancelBtn.addEventListener("click", closeModal);
+      if (cvModal) {
+        cvModal.addEventListener("click", function (e) {
+          if (e.target === cvModal) closeModal();
+        });
+      }
+
+      if (cvForm) {
+        cvForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var name = document.getElementById("reqName").value.trim();
+          var email = document.getElementById("reqEmail").value.trim();
+          var msg = document.getElementById("reqAffiliation").value.trim();
+
+          if (CV_FORM_ENDPOINT) {
+            fetch(CV_FORM_ENDPOINT, {
+              method: "POST",
+              headers: { "Content-Type": "application/json", "Accept": "application/json" },
+              body: JSON.stringify({ name: name, email: email, message: msg, _subject: "[CV Request] " + name })
+            })
+            .then(function (res) {
+              if (!res.ok) throw new Error("Request failed");
+              cvStatus.style.display = "block";
+              cvStatus.textContent = "Your CV request has been sent to nguyentrk@gmail.com.";
+              cvForm.reset();
+            })
+            .catch(function () {
+              cvStatus.style.display = "block";
+              cvStatus.textContent = "Direct form failed; please email nguyentrk@gmail.com directly.";
+            });
+          } else {
+            var subject = encodeURIComponent("[CV Request] Request for Academic CV — " + name);
+            var body = encodeURIComponent(
+              "Dear Dr. Nguyen Khoa Tran,\n\n" +
+              "I would like to request a copy of your full academic CV.\n\n" +
+              "Name: " + name + "\n" +
+              "Email: " + email + "\n" +
+              "Affiliation / Purpose:\n" + msg + "\n"
+            );
+            window.location.href = "mailto:nguyentrk@gmail.com?subject=" + subject + "&body=" + body;
+            cvStatus.style.display = "block";
+            cvStatus.textContent = "Opening your email client with a pre-filled request to nguyentrk@gmail.com.";
+          }
+        });
+      }
+
+      // GoatCounter live visit display (works on nguyentrk.github.io)
+      (function () {
+        var el = document.getElementById("gcCount");
+        if (!el) return;
+        try {
+          fetch("https://nguyentrk.goatcounter.com/counter/" + encodeURIComponent(window.location.pathname) + ".json")
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (data) {
+              if (data && data.count) {
+                el.textContent = data.count + " visits since December 2026";
+              }
+            })
+            .catch(function () {});
+        } catch (err) {}
+      })();
+    })();
+  </script>
+  <script data-goatcounter="https://nguyentrk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
